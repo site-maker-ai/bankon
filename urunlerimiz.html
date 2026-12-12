@@ -3,710 +3,718 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bankon Gıda’nın toptan piliç, şarküteri, süt ürünleri, hazır gıda, sos, yağ ve dondurulmuş ürün kataloğu.">
     <title>Bankon Gıda - Ürünlerimiz</title>
+    <link rel="icon" type="image/png" href="ec_logo.png">
+    <meta name="theme-color" content="#173d2e">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
     <div class="topbar">
         <div class="container topbar-inner">
-            <span><i class="fas fa-phone-alt"></i> 0332 355 82 42</span>
-            <span><i class="fas fa-map-marker-alt"></i> Karatay / Konya</span>
+            <span>Karatay / Konya</span>
+            <a href="tel:+903323558242"><i class="fas fa-phone" aria-hidden="true"></i> 0332 355 82 42</a>
         </div>
     </div>
-
-    <!-- Navigation Menu -->
-    <nav class="navbar">
-        <div class="container">
-            <a href="index.html" class="logo" aria-label="Bankon ana sayfa">
-                <img src="logo3.png" alt="Bankon Logo" id="logo-img">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo" aria-label="Bankon Gıda ana sayfa">
+                <img src="logo3.png" alt="Bankon Gıda" width="949" height="551">
             </a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Ana Sayfa</a></li>
-                <li><a href="hakkimizda.html">Hakkımızda</a></li>
-                <li><a href="urunlerimiz.html" class="active">Ürünlerimiz</a></li>
-                <li><a href="partnerlerimiz.html">Partnerlerimiz</a></li>
-                <li><a href="iletisim.html">İletişim</a></li>
-            </ul>
-            <div class="nav-actions">
-                <a href="iletisim.html" class="nav-cta">İletişime Geç</a>
-            </div>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+            <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">
+                <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+                <span class="sr-only">Menüyü aç</span>
+            </button>
+            <nav class="site-nav" aria-label="Ana menü">
+                <ul id="site-menu">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunlerimiz.html" aria-current="page">Ürünlerimiz</a></li>
+                    <li><a href="partnerlerimiz.html">Partnerlerimiz</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </nav>
+            <a href="iletisim.html" class="button header-button">Teklif Alın <span aria-hidden="true">↗</span></a>
         </div>
-    </nav>
+    </header>
 
-    <!-- Page Header -->
-    <section class="page-header page-header-products">
-        <div class="container">
-            <h1>Ürünlerimiz</h1>
-            <p>Geniş ve kaliteli ürün yelpazesi ile hizmetinizdeyiz</p>
-        </div>
-    </section>
-
-    <!-- Products Section -->
-    <section class="products-section">
-        <div class="container">
-            
-            <!-- Intro Text -->
-            <div class="products-intro">
-                <h2>50 Yıllık Güven ve Kalite</h2>
-                <p>Bankon Gıda olarak 50 yıllık tecrübemizle, gıda sektöründe kalite ve güvenin adresi olmaya devam ediyoruz. Geniş ürün yelpazemiz ile market zincirleri, restoranlar, otel ve catering firmaları başta olmak üzere tüm iş ortaklarımıza kesintisiz hizmet sunuyoruz.</p>
+    <main id="icerik" tabindex="-1">
+        <section class="page-header page-header-products">
+            <div class="container">
+                <h1>Ürünlerimiz</h1>
+                <p>Market zincirleri, restoranlar, oteller ve catering firmaları için toptan gıda ve ev dışı tüketim (EDT) ürünleri.</p>
             </div>
+        </section>
 
-            <!-- Piliç Ürünleri -->
-            <div class="product-category-showcase">
-                <div class="category-header-main">
-                    <i class="fas fa-drumstick-bite"></i>
-                    <h2>Piliç Ürünleri</h2>
+        <!-- Products Section -->
+        <section class="products-section">
+            <div class="container">
+                <nav class="catalog-nav" id="urun-kategorileri" aria-label="Ürün kategorileri">
+                    <ul>
+                        <li><a href="#pilic">Piliç Ürünleri</a></li>
+                        <li><a href="#sarkuteri">Şarküteri Ürünleri</a></li>
+                        <li><a href="#sut">Süt ve Süt Ürünleri</a></li>
+                        <li><a href="#hazir-gida">Hamur İşi ve Hazır Gıda</a></li>
+                        <li><a href="#sos">Sos Ürünleri</a></li>
+                        <li><a href="#yaglar">Yağlar</a></li>
+                        <li><a href="#dondurulmus">Dondurulmuş Ürünler</a></li>
+                        <li><a href="#diger">Diğer Ürünler</a></li>
+                </ul>
+            </nav>
+
+                <!-- Piliç Ürünleri -->
+                <div class="product-category-showcase" id="pilic">
+                    <div class="category-header-main">
+                        <i class="fas fa-drumstick-bite" aria-hidden="true"></i>
+                        <h2>Piliç Ürünleri</h2>
+                    </div>
+                    <p class="category-intro">Taze, hijyenik ve kaliteli piliç ürünlerimiz. Günlük taze tedarik ile en yüksek standartlarda hizmet sunuyoruz.</p>
+
+                    <div class="products-grid-images">
+                        <!-- Tüm Piliç -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/tum_pilic.jpeg" alt="Tüm Piliç" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Tüm Piliç</h3>
+                                <p>Günlük taze, bütün piliç. Sertifikalı üretimden direkt olarak tedarik edilmektedir.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Günlük taze</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Sertifikalı</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Hijyenik paketleme</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Çiğ Piliç Eti -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/cig_pilic_eti.jpg" alt="Çiğ Piliç Eti" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Çiğ Piliç Eti</h3>
+                                <p>Parça ve kuşbaşı kesim çiğ piliç eti. Restoran ve toptan mutfaklar için taze tedarik.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Günlük kesim</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Farklı parça seçenekleri</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Soğuk zincirle teslim</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Fileto -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/fileto.jpg" alt="Piliç Fileto" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Piliç Fileto (Göğüs)</h3>
+                                <p>Kemiksiz, yağsız piliç göğüs fileto. Diyet ve sağlıklı beslenme için ideal seçim.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Kemiksiz ve yağsız</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Protein deposu</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Çok yönlü kullanım</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Kanat -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/kanat.jpg" alt="Piliç Kanat" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Piliç Kanat</h3>
+                                <p>Soslu, fırın veya ızgara için mükemmel. BBQ, buffalo ve teriyaki soslarla harika uyum.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Taze ve lezzetli</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Izgara için ideal</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Farklı boy seçenekleri</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Nugget -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/nugget.jpg" alt="Tavuk Nugget" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Tavuk Nugget</h3>
+                                <p>Çıtır, lezzetli ve pratik. Çocukların favorisi, ailelerin vazgeçilmezi. Fast-food ve ev tüketimi için ideal.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Hazır ve pratik</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Çıtır kaplama</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Hızlı pişirim</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Piliç Şarküteri Ürünleri -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/pilic_sarkuteri.jpg" alt="Piliç Şarküteri Ürünleri" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Piliç Şarküteri Ürünleri</h3>
+                                <p>Füme piliç göğsü, dilimli piliç salamı ve sosisleri. Kahvaltı ve sandviç için hafif ve lezzetli alternatif.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Düşük yağ oranı</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> İnce dilimli</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Uzun raf ömrü</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Piliç Köfte Çeşitleri -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/pilic_kofte.jpg" alt="Piliç Köfte Çeşitleri" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Piliç Köfte Çeşitleri</h3>
+                                <p>Izgaralık ve fırınlık piliç köfteler. Baharatlı ve klasik tarifler ile hızlı servise uygun.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Hazır şekillendirilmiş</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Izgara/fırın uyumlu</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Farklı gramaj seçenekleri</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Piliç Döner Çeşitleri -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/pilic_doner.jpg" alt="Piliç Döner Çeşitleri" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Piliç Döner Çeşitleri</h3>
+                                <p>Baton ve yaprak piliç döner. Restoran ve fast-food işletmeleri için pişmeye hazır formatlar.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Marine edilmiş</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Baton/yaprak seçenekleri</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Kolay pişirim</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <p class="category-intro">Taze, hijyenik ve kaliteli piliç ürünlerimiz. Günlük taze tedarik ile en yüksek standartlarda hizmet sunuyoruz.</p>
-                
-                <div class="products-grid-images">
-                    <!-- Tüm Piliç -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/tum_pilic.jpeg" alt="Tüm Piliç" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Tüm Piliç</h3>
-                            <p>Günlük taze, bütün piliç. Sertifikalı üretimden direkt olarak tedarik edilmektedir.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Günlük taze</li>
-                                <li><i class="fas fa-check"></i> Sertifikalı</li>
-                                <li><i class="fas fa-check"></i> Hijyenik paketleme</li>
-                            </ul>
-                        </div>
-                    </div>
 
-                    <!-- Çiğ Piliç Eti -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/cig_pilic_eti.jpg" alt="Çiğ Piliç Eti" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Çiğ Piliç Eti</h3>
-                            <p>Parça ve kuşbaşı kesim çiğ piliç eti. Restoran ve toptan mutfaklar için taze tedarik.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Günlük kesim</li>
-                                <li><i class="fas fa-check"></i> Farklı parça seçenekleri</li>
-                                <li><i class="fas fa-check"></i> Soğuk zincirle teslim</li>
-                            </ul>
-                        </div>
+                <!-- Şarküteri Ürünleri -->
+                <div class="product-category-showcase" id="sarkuteri">
+                    <div class="category-header-main">
+                        <i class="fas fa-bacon" aria-hidden="true"></i>
+                        <h2>Şarküteri Ürünleri</h2>
                     </div>
+                    <p class="category-intro">Premium kalite şarküteri ürünleri. Kahvaltı sofralarının ve meze çeşitlerinin vazgeçilmez lezzetleri.</p>
 
-                    <!-- Fileto -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/fileto.jpg" alt="Piliç Fileto" class="product-img">
+                    <div class="products-grid-images">
+                        <!-- Sosis -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/sosis.jpg" alt="Sosis" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Sosis Çeşitleri</h3>
+                                <p>Jumbo sosis, kokteyl sosis ve özel baharatlı sosislerimiz. Kahvaltı ve atıştırmalıklar için mükemmel.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Farklı boy seçenekleri</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Premium et kalitesi</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Hijyenik paketleme</li>
+                                </ul>
+                            </div>
                         </div>
-                        <div class="product-info">
-                            <h3>Piliç Fileto (Göğüs)</h3>
-                            <p>Kemiksiz, yağsız piliç göğüs fileto. Diyet ve sağlıklı beslenme için ideal seçim.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Kemiksiz ve yağsız</li>
-                                <li><i class="fas fa-check"></i> Protein deposu</li>
-                                <li><i class="fas fa-check"></i> Çok yönlü kullanım</li>
-                            </ul>
-                        </div>
-                    </div>
 
-                    <!-- Kanat -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/kanat.jpg" alt="Piliç Kanat" class="product-img">
+                        <!-- Salam -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/salam.jpg" alt="Salam" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Salam & Jambon</h3>
+                                <p>Dilimli ve rulo salam çeşitleri. Hindi ve dana jambon. Kahvaltı ve sandviçler için ideal.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> İnce dilimli</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Uzun raf ömrü</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Zengin lezzet</li>
+                                </ul>
+                            </div>
                         </div>
-                        <div class="product-info">
-                            <h3>Piliç Kanat</h3>
-                            <p>Soslu, fırın veya ızgara için mükemmel. BBQ, buffalo ve teriyaki soslarla harika uyum.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Taze ve lezzetli</li>
-                                <li><i class="fas fa-check"></i> Izgara için ideal</li>
-                                <li><i class="fas fa-check"></i> Farklı boy seçenekleri</li>
-                            </ul>
-                        </div>
-                    </div>
 
-                    <!-- Nugget -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/nugget.jpg" alt="Tavuk Nugget" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Tavuk Nugget</h3>
-                            <p>Çıtır, lezzetli ve pratik. Çocukların favorisi, ailelerin vazgeçilmezi. Fast-food ve ev tüketimi için ideal.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Hazır ve pratik</li>
-                                <li><i class="fas fa-check"></i> Çıtır kaplama</li>
-                                <li><i class="fas fa-check"></i> Hızlı pişirim</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Piliç Şarküteri Ürünleri -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/pilic_sarkuteri.jpg" alt="Piliç Şarküteri Ürünleri" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Piliç Şarküteri Ürünleri</h3>
-                            <p>Füme piliç göğsü, dilimli piliç salamı ve sosisleri. Kahvaltı ve sandviç için hafif ve lezzetli alternatif.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Düşük yağ oranı</li>
-                                <li><i class="fas fa-check"></i> İnce dilimli</li>
-                                <li><i class="fas fa-check"></i> Uzun raf ömrü</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Piliç Köfte Çeşitleri -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/pilic_kofte.jpg" alt="Piliç Köfte Çeşitleri" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Piliç Köfte Çeşitleri</h3>
-                            <p>Izgaralık ve fırınlık piliç köfteler. Baharatlı ve klasik tarifler ile hızlı servise uygun.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Hazır şekillendirilmiş</li>
-                                <li><i class="fas fa-check"></i> Izgara/fırın uyumlu</li>
-                                <li><i class="fas fa-check"></i> Farklı gramaj seçenekleri</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Piliç Döner Çeşitleri -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/pilic_doner.jpg" alt="Piliç Döner Çeşitleri" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Piliç Döner Çeşitleri</h3>
-                            <p>Baton ve yaprak piliç döner. Restoran ve fast-food işletmeleri için pişmeye hazır formatlar.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Marine edilmiş</li>
-                                <li><i class="fas fa-check"></i> Baton/yaprak seçenekleri</li>
-                                <li><i class="fas fa-check"></i> Kolay pişirim</li>
-                            </ul>
+                        <!-- Kumru Tost -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/kumru tost.jpg" alt="Kumru Tost" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Kumru & Tost Malzemeleri</h3>
+                                <p>Özel tost peyniri, dilimli salamlar ve kumru malzemeleri. Fast-food işletmeleri için hazır paketler.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Hazır kullanım</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Pratik paketleme</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Erime garantili</li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- Süt ve Süt Ürünleri -->
+                <div class="product-category-showcase" id="sut">
+                    <div class="category-header-main">
+                        <i class="fas fa-cheese" aria-hidden="true"></i>
+                        <h2>Süt ve Süt Ürünleri</h2>
+                    </div>
+                    <p class="category-intro">Doğal ve taze süt ürünleri. Kahvaltı sofralarından profesyonel mutfaklara kadar geniş kullanım alanı.</p>
+
+                    <div class="products-grid-images">
+                        <!-- Ayran -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/ayran.jpg" alt="Ayran" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Ayran</h3>
+                                <p>Doğal, katkısız ayran. Şişe ve bardak seçenekleri ile restoran, catering ve market tedariki için ideal.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> %100 doğal</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Farklı boy seçenekleri</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Soğuk zincirle teslim</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Yoğurt -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/yogurt.jpg" alt="Yoğurt" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Yoğurt</h3>
+                                <p>Süzme ve kase yoğurt çeşitleri. Kıvamı ve lezzeti ile kahvaltı ve tatlı tariflerinde vazgeçilmez.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Kremalı kıvam</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Kova ve kase seçenekleri</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Katkısız üretim</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Tereyağı -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/tereyagi.jpg" alt="Tereyağı" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Tereyağı</h3>
+                                <p>Sade ve tuzlu tereyağı seçenekleri. Kahvaltılık ve pastacılık kullanımına uygun paketleme.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> %100 saf süt yağı</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Sade/tuzlu seçenek</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Uzun raf ömrü</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Kaşar Peyniri -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/kasar_peyniri.jpg" alt="Kaşar Peyniri" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Kaşar Peyniri</h3>
+                                <p>Taze ve eski kaşar peyniri çeşitleri. Blok ve dilimli formatları ile tost, pizza ve sofralık kullanım.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Blok ve dilimli seçenek</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> İyi erime özelliği</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Zengin lezzet</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hamur İşi ve Hazır Gıda -->
+                <div class="product-category-showcase" id="hazir-gida">
+                    <div class="category-header-main">
+                        <i class="fas fa-bread-slice" aria-hidden="true"></i>
+                        <h2>Hamur İşi ve Hazır Gıda</h2>
+                    </div>
+                    <p class="category-intro">Pratik ve lezzetli hamur işi ürünleri. Ev, restoran ve catering kullanımına uygun hazır çözümler.</p>
+
+                    <div class="products-grid-images">
+                        <!-- Mantı -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/manti.jpg" alt="Mantı" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Mantı</h3>
+                                <p>El açması geleneksel mantı. Dondurulmuş formatta, pişirmeye hazır pratik paketleme.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> El açması tarif</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Dondurulmuş, hazır</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Toplu paket seçenekleri</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Milföy -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/milfoy.jpg" alt="Milföy" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Milföy</h3>
+                                <p>Katmerli, çıtır milföy hamuru. Tatlı ve tuzlu tariflerde kullanıma hazır yaprak formatı.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Katmerli doku</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Kullanıma hazır</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Çok amaçlı kullanım</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Börek Çeşitleri -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/borek.jpg" alt="Börek Çeşitleri" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Börek Çeşitleri</h3>
+                                <p>Peynirli, kıymalı ve patatesli börek çeşitleri. Kahvaltı sofraları ve catering menüleri için ideal.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Çeşitli iç harç seçenekleri</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Dondurulmuş, hazır pişirim</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Toplu paketleme</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pizza Çeşitleri -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/pizza.jpg" alt="Pizza Çeşitleri" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Pizza Çeşitleri</h3>
+                                <p>Karışık, sucuklu ve tavuklu pizza çeşitleri. Fast-food ve catering hizmetleri için hazır pişirim formatı.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Çeşitli malzeme seçenekleri</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Hızlı pişirim</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Bireysel ve aile boyu</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pizza Tabanı Çeşitleri -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/pizza_tabani.jpg" alt="Pizza Tabanı Çeşitleri" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Pizza Tabanı Çeşitleri</h3>
+                                <p>İnce ve kalın kabuklu pizza tabanları. Pizzacılar ve restoranlar için hazır, pişirmeye uygun format.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> İnce/kalın kabuk seçeneği</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Farklı çap seçenekleri</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Uzun raf ömrü</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sos Ürünleri -->
+                <div class="product-category-showcase" id="sos">
+                    <div class="category-header-main">
+                        <i class="fas fa-pepper-hot" aria-hidden="true"></i>
+                        <h2>Sos Ürünleri</h2>
+                    </div>
+                    <p class="category-intro">Zengin sos çeşitlerimiz ile yemeklerinize lezzet katın. Profesyonel mutfaklar için toplu paketleme seçenekleri.</p>
+
+                    <div class="products-grid-images">
+                        <!-- Soslar Genel -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/sos.jpg" alt="Çeşitli Soslar" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Sos Çeşitleri</h3>
+                                <p>BBQ, ranch, Buffalo, acılı ve özel tarifli soslarımız. Her damak zevkine uygun seçenekler.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> 10+ çeşit sos</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Toplu paketler</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Uzun raf ömrü</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Mayonez -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/mayonez.jpg" alt="Mayonez" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Mayonez</h3>
+                                <p>Kremalı, hafif ve klasik mayonez çeşitlerimiz. Sandviç, salata ve soslar için mükemmel baz.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Farklı boy seçenekleri</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Kremalı doku</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Çok amaçlı kullanım</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Ketçap -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/ketcap.jpg" alt="Ketçap" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Ketçap</h3>
+                                <p>Domates bazlı, tatl ve lezzetli ketçaplarımız. Her yaştan tüketicinin vazgeçilmezi.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> %100 domates</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Doğal içerik</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Sıkma ve cam şişe</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Yağlar -->
+                <div class="product-category-showcase" id="yaglar">
+                    <div class="category-header-main">
+                        <i class="fas fa-oil-can" aria-hidden="true"></i>
+                        <h2>Yağlar</h2>
+                    </div>
+                    <p class="category-intro">Mutfak ve kızartma yağları. Sağlıklı ve kaliteli yağ seçeneklerimizle lezzetli yemekler hazırlayın.</p>
+
+                    <div class="products-grid-images">
+                        <!-- Ayçiçek Yağı -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/aycicek_yagı.jpg" alt="Ayçiçek Yağı" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Ayçiçek Yağı</h3>
+                                <p>Saf ve doğal ayçiçek yağı. Salata, kızartma ve pişirme için çok amaçlı kullanım.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> %100 saf</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Rafine ve natürel</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> 1L, 5L, 10L seçenekler</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Kızartma Yağı -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/kıızartma_yagi.png" alt="Kızartma Yağı" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Profesyonel Kızartma Yağı</h3>
+                                <p>Yüksek ısıya dayanıklı, uzun ömürlü kızartma yağı. Fast-food ve restoranlar için ideal.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Yüksek yanma noktası</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Uzun kullanım ömrü</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Toplu paketler</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dondurulmuş Sebze ve Ürünler -->
+                <div class="product-category-showcase" id="dondurulmus">
+                    <div class="category-header-main">
+                        <i class="fas fa-snowflake" aria-hidden="true"></i>
+                        <h2>Dondurulmuş Ürünler</h2>
+                    </div>
+                    <p class="category-intro">Pratikte uzmanlaşmış dondurulmuş sebze ve gıda ürünleri. Hijyenik ve uzun ömürlü.</p>
+
+                    <div class="products-grid-images">
+                        <!-- Patates -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/patates2.png" alt="Patates Kızartması" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Patates Kızartması</h3>
+                                <p>Dondurulmuş, hazır kesim patates kızartması. Farklı kesim ve kalınlık seçenekleri.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Hazır kesim</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Hızlı pişirim</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Çıtır sonuç garantili</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Fasulye -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/fasulye.jpg" alt="Dondurulmuş Fasulye" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Dondurulmuş Fasulye</h3>
+                                <p>Taze dondurulmuş yeşil fasulye. Vitamin değerini koruyarak uzun süre saklanabilir.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Taze dondurulmuş</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Vitamin korumalı</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Pratik kullanım</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Mısır -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/mısır1.webp" alt="Dondurulmuş Mısır" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Dondurulmuş Mısır</h3>
+                                <p>Tatlı mısır, dane halinde dondurulmuş. Salata, çorba ve garnitür için ideal.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Tatlı ve taze</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Dane halinde</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Çok yönlü kullanım</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Türlü -->
+                        <div class="product-card-image">
+                            <div class="product-image-wrapper">
+                                <img src="products/türlü 2.jpg" alt="Karışık Turşu" class="product-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="product-info">
+                                <h3>Karışık Turşu</h3>
+                                <p>Geleneksel Türk turşuları. Lahana, biber, havuç ve karma turşu çeşitlerimiz.</p>
+                                <ul class="product-features">
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> El yapımı lezzet</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Doğal fermentasyon</li>
+                                    <li><i class="fas fa-check" aria-hidden="true"></i> Çeşitli boylar</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quality Assurance Section -->
+                <div class="quality-section">
+                    <h2 class="section-title">Kalite Güvencemiz</h2>
+                    <p class="quality-intro">Bankon Gıda olarak, tüm ürünlerimizde en yüksek kalite standartlarını uyguluyoruz.</p>
+                    <div class="quality-grid">
+                        <div class="quality-item">
+                            <i class="fas fa-certificate" aria-hidden="true"></i>
+                            <h3>Sertifikalı Üretim</h3>
+                            <p>ISO 9001, HACCP ve TSE belgeli ürünler. Uluslararası kalite standartlarına uygun üretim.</p>
+                        </div>
+                        <div class="quality-item">
+                            <i class="fas fa-snowflake" aria-hidden="true"></i>
+                            <h3>Soğuk Zincir</h3>
+                            <p>Üretimden teslimat anına kadar kesintisiz soğuk zincir garantisi. -18°C saklama koşulları.</p>
+                        </div>
+                        <div class="quality-item">
+                            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                            <h3>Hijyen Standartları</h3>
+                            <p>En yüksek hijyen standartlarında işleme ve paketleme. Düzenli laboratuvar testleri.</p>
+                        </div>
+                        <div class="quality-item">
+                            <i class="fas fa-truck-fast" aria-hidden="true"></i>
+                            <h3>Hızlı Teslimat</h3>
+                            <p>Türkiye geneline 24 saat içinde teslimat. Soğuk zincir araçlarımızla güvenli nakliye.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Product Categories -->
+                <div class="additional-categories" id="diger">
+                    <h2 class="section-title">Diğer Ürün Kategorilerimiz</h2>
+                    <div class="categories-list">
+                        <div class="category-item">
+                            <i class="fas fa-drumstick-bite" aria-hidden="true"></i>
+                            <h3>Köfte Ürünleri</h3>
+                            <p>İnegöl köfte, ızgara köfte, mini köfteler</p>
+                        </div>
+                        <div class="category-item">
+                            <i class="fas fa-hamburger" aria-hidden="true"></i>
+                            <h3>Burger Köfteleri</h3>
+                            <p>Tavuk, dana ve vegan burger çeşitleri</p>
+                        </div>
+                        <div class="category-item">
+                            <i class="fas fa-mortar-pestle" aria-hidden="true"></i>
+                            <h3>Salçalar</h3>
+                            <p>Domates, biber ve karışık salça</p>
+                        </div>
+                        <div class="category-item">
+                            <i class="fas fa-cow" aria-hidden="true"></i>
+                            <h3>Dana Ürünleri</h3>
+                            <p>Kuşbaşı, kıyma, biftek ve rozbif</p>
+                        </div>
+                        <div class="category-item">
+                            <i class="fas fa-cookie-bite" aria-hidden="true"></i>
+                            <h3>Kaplamalı Ürünler</h3>
+                            <p>Crispy chicken, pane tavuk, soslu kanatlar</p>
+                        </div>
+                        <div class="category-item" id="catering">
+                            <i class="fas fa-concierge-bell" aria-hidden="true"></i>
+                            <h3>Catering Ürünleri</h3>
+                            <p>Toplu paketler ve hazır yemekler</p>
+                        </div>
+                    </div>
+                </div>
+
+
             </div>
+        </section>
 
-            <!-- Şarküteri Ürünleri -->
-            <div class="product-category-showcase">
-                <div class="category-header-main">
-                    <i class="fas fa-bacon"></i>
-                    <h2>Şarküteri Ürünleri</h2>
+        <section class="cta-section">
+            <div class="container cta-layout">
+                <div>
+                    <h2>Ürünlerimiz hakkında bilgi alın</h2>
+                    <p>Stok, fiyat ve sipariş bilgileri için satış ekibimizle görüşün.</p>
                 </div>
-                <p class="category-intro">Premium kalite şarküteri ürünleri. Kahvaltı sofralarının ve meze çeşitlerinin vazgeçilmez lezzetleri.</p>
-                
-                <div class="products-grid-images">
-                    <!-- Sosis -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/sosis.jpg" alt="Sosis" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Sosis Çeşitleri</h3>
-                            <p>Jumbo sosis, kokteyl sosis ve özel baharatlı sosislerimiz. Kahvaltı ve atıştırmalıklar için mükemmel.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Farklı boy seçenekleri</li>
-                                <li><i class="fas fa-check"></i> Premium et kalitesi</li>
-                                <li><i class="fas fa-check"></i> Hijyenik paketleme</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Salam -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/salam.jpg" alt="Salam" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Salam & Jambon</h3>
-                            <p>Dilimli ve rulo salam çeşitleri. Hindi ve dana jambon. Kahvaltı ve sandviçler için ideal.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> İnce dilimli</li>
-                                <li><i class="fas fa-check"></i> Uzun raf ömrü</li>
-                                <li><i class="fas fa-check"></i> Zengin lezzet</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Kumru Tost -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/kumru tost.jpg" alt="Kumru Tost" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Kumru & Tost Malzemeleri</h3>
-                            <p>Özel tost peyniri, dilimli salamlar ve kumru malzemeleri. Fast-food işletmeleri için hazır paketler.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Hazır kullanım</li>
-                                <li><i class="fas fa-check"></i> Pratik paketleme</li>
-                                <li><i class="fas fa-check"></i> Erime garantili</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+                <a href="iletisim.html" class="button">Teklif Alın <span aria-hidden="true">↗</span></a>
             </div>
+        </section>
+    </main>
 
-            <!-- Süt ve Süt Ürünleri -->
-            <div class="product-category-showcase">
-                <div class="category-header-main">
-                    <i class="fas fa-cheese"></i>
-                    <h2>Süt ve Süt Ürünleri</h2>
-                </div>
-                <p class="category-intro">Doğal ve taze süt ürünleri. Kahvaltı sofralarından profesyonel mutfaklara kadar geniş kullanım alanı.</p>
-
-                <div class="products-grid-images">
-                    <!-- Ayran -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/ayran.jpg" alt="Ayran" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Ayran</h3>
-                            <p>Doğal, katkısız ayran. Şişe ve bardak seçenekleri ile restoran, catering ve market tedariki için ideal.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> %100 doğal</li>
-                                <li><i class="fas fa-check"></i> Farklı boy seçenekleri</li>
-                                <li><i class="fas fa-check"></i> Soğuk zincirle teslim</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Yoğurt -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/yogurt.jpg" alt="Yoğurt" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Yoğurt</h3>
-                            <p>Süzme ve kase yoğurt çeşitleri. Kıvamı ve lezzeti ile kahvaltı ve tatlı tariflerinde vazgeçilmez.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Kremalı kıvam</li>
-                                <li><i class="fas fa-check"></i> Kova ve kase seçenekleri</li>
-                                <li><i class="fas fa-check"></i> Katkısız üretim</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Tereyağı -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/tereyagi.jpg" alt="Tereyağı" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Tereyağı</h3>
-                            <p>Sade ve tuzlu tereyağı seçenekleri. Kahvaltılık ve pastacılık kullanımına uygun paketleme.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> %100 saf süt yağı</li>
-                                <li><i class="fas fa-check"></i> Sade/tuzlu seçenek</li>
-                                <li><i class="fas fa-check"></i> Uzun raf ömrü</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Kaşar Peyniri -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/kasar_peyniri.jpg" alt="Kaşar Peyniri" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Kaşar Peyniri</h3>
-                            <p>Taze ve eski kaşar peyniri çeşitleri. Blok ve dilimli formatları ile tost, pizza ve sofralık kullanım.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Blok ve dilimli seçenek</li>
-                                <li><i class="fas fa-check"></i> İyi erime özelliği</li>
-                                <li><i class="fas fa-check"></i> Zengin lezzet</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Hamur İşi ve Hazır Gıda -->
-            <div class="product-category-showcase">
-                <div class="category-header-main">
-                    <i class="fas fa-bread-slice"></i>
-                    <h2>Hamur İşi ve Hazır Gıda</h2>
-                </div>
-                <p class="category-intro">Pratik ve lezzetli hamur işi ürünleri. Ev, restoran ve catering kullanımına uygun hazır çözümler.</p>
-
-                <div class="products-grid-images">
-                    <!-- Mantı -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/manti.jpg" alt="Mantı" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Mantı</h3>
-                            <p>El açması geleneksel mantı. Dondurulmuş formatta, pişirmeye hazır pratik paketleme.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> El açması tarif</li>
-                                <li><i class="fas fa-check"></i> Dondurulmuş, hazır</li>
-                                <li><i class="fas fa-check"></i> Toplu paket seçenekleri</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Milföy -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/milfoy.jpg" alt="Milföy" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Milföy</h3>
-                            <p>Katmerli, çıtır milföy hamuru. Tatlı ve tuzlu tariflerde kullanıma hazır yaprak formatı.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Katmerli doku</li>
-                                <li><i class="fas fa-check"></i> Kullanıma hazır</li>
-                                <li><i class="fas fa-check"></i> Çok amaçlı kullanım</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Börek Çeşitleri -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/borek.jpg" alt="Börek Çeşitleri" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Börek Çeşitleri</h3>
-                            <p>Peynirli, kıymalı ve patatesli börek çeşitleri. Kahvaltı sofraları ve catering menüleri için ideal.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Çeşitli iç harç seçenekleri</li>
-                                <li><i class="fas fa-check"></i> Dondurulmuş, hazır pişirim</li>
-                                <li><i class="fas fa-check"></i> Toplu paketleme</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Pizza Çeşitleri -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/pizza.jpg" alt="Pizza Çeşitleri" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Pizza Çeşitleri</h3>
-                            <p>Karışık, sucuklu ve tavuklu pizza çeşitleri. Fast-food ve catering hizmetleri için hazır pişirim formatı.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Çeşitli malzeme seçenekleri</li>
-                                <li><i class="fas fa-check"></i> Hızlı pişirim</li>
-                                <li><i class="fas fa-check"></i> Bireysel ve aile boyu</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Pizza Tabanı Çeşitleri -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/pizza_tabani.jpg" alt="Pizza Tabanı Çeşitleri" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Pizza Tabanı Çeşitleri</h3>
-                            <p>İnce ve kalın kabuklu pizza tabanları. Pizzacılar ve restoranlar için hazır, pişirmeye uygun format.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> İnce/kalın kabuk seçeneği</li>
-                                <li><i class="fas fa-check"></i> Farklı çap seçenekleri</li>
-                                <li><i class="fas fa-check"></i> Uzun raf ömrü</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Sos Ürünleri -->
-            <div class="product-category-showcase">
-                <div class="category-header-main">
-                    <i class="fas fa-pepper-hot"></i>
-                    <h2>Sos Ürünleri</h2>
-                </div>
-                <p class="category-intro">Zengin sos çeşitlerimiz ile yemeklerinize lezzet katın. Profesyonel mutfaklar için toplu paketleme seçenekleri.</p>
-                
-                <div class="products-grid-images">
-                    <!-- Soslar Genel -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/sos.jpg" alt="Çeşitli Soslar" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Sos Çeşitleri</h3>
-                            <p>BBQ, ranch, Buffalo, acılı ve özel tarifli soslarımız. Her damak zevkine uygun seçenekler.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> 10+ çeşit sos</li>
-                                <li><i class="fas fa-check"></i> Toplu paketler</li>
-                                <li><i class="fas fa-check"></i> Uzun raf ömrü</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Mayonez -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/mayonez.jpg" alt="Mayonez" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Mayonez</h3>
-                            <p>Kremalı, hafif ve klasik mayonez çeşitlerimiz. Sandviç, salata ve soslar için mükemmel baz.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Farklı boy seçenekleri</li>
-                                <li><i class="fas fa-check"></i> Kremalı doku</li>
-                                <li><i class="fas fa-check"></i> Çok amaçlı kullanım</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Ketçap -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/ketcap.jpg" alt="Ketçap" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Ketçap</h3>
-                            <p>Domates bazlı, tatl ve lezzetli ketçaplarımız. Her yaştan tüketicinin vazgeçilmezi.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> %100 domates</li>
-                                <li><i class="fas fa-check"></i> Doğal içerik</li>
-                                <li><i class="fas fa-check"></i> Sıkma ve cam şişe</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Yağlar -->
-            <div class="product-category-showcase">
-                <div class="category-header-main">
-                    <i class="fas fa-oil-can"></i>
-                    <h2>Yağlar</h2>
-                </div>
-                <p class="category-intro">Mutfak ve kızartma yağları. Sağlıklı ve kaliteli yağ seçeneklerimizle lezzetli yemekler hazırlayın.</p>
-                
-                <div class="products-grid-images">
-                    <!-- Ayçiçek Yağı -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/aycicek_yagı.jpg" alt="Ayçiçek Yağı" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Ayçiçek Yağı</h3>
-                            <p>Saf ve doğal ayçiçek yağı. Salata, kızartma ve pişirme için çok amaçlı kullanım.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> %100 saf</li>
-                                <li><i class="fas fa-check"></i> Rafine ve natürel</li>
-                                <li><i class="fas fa-check"></i> 1L, 5L, 10L seçenekler</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Kızartma Yağı -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/kıızartma_yagi.png" alt="Kızartma Yağı" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Profesyonel Kızartma Yağı</h3>
-                            <p>Yüksek ısıya dayanıklı, uzun ömürlü kızartma yağı. Fast-food ve restoranlar için ideal.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Yüksek yanma noktası</li>
-                                <li><i class="fas fa-check"></i> Uzun kullanım ömrü</li>
-                                <li><i class="fas fa-check"></i> Toplu paketler</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Dondurulmuş Sebze ve Ürünler -->
-            <div class="product-category-showcase">
-                <div class="category-header-main">
-                    <i class="fas fa-snowflake"></i>
-                    <h2>Dondurulmuş Ürünler</h2>
-                </div>
-                <p class="category-intro">Pratikte uzmanlaşmış dondurulmuş sebze ve gıda ürünleri. Hijyenik ve uzun ömürlü.</p>
-                
-                <div class="products-grid-images">
-                    <!-- Patates -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/patates2.png" alt="Patates Kızartması" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Patates Kızartması</h3>
-                            <p>Dondurulmuş, hazır kesim patates kızartması. Farklı kesim ve kalınlık seçenekleri.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Hazır kesim</li>
-                                <li><i class="fas fa-check"></i> Hızlı pişirim</li>
-                                <li><i class="fas fa-check"></i> Çıtır sonuç garantili</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Fasulye -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/fasulye.jpg" alt="Dondurulmuş Fasulye" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Dondurulmuş Fasulye</h3>
-                            <p>Taze dondurulmuş yeşil fasulye. Vitamin değerini koruyarak uzun süre saklanabilir.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Taze dondurulmuş</li>
-                                <li><i class="fas fa-check"></i> Vitamin korumalı</li>
-                                <li><i class="fas fa-check"></i> Pratik kullanım</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Mısır -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/mısır1.webp" alt="Dondurulmuş Mısır" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Dondurulmuş Mısır</h3>
-                            <p>Tatlı mısır, dane halinde dondurulmuş. Salata, çorba ve garnitür için ideal.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> Tatlı ve taze</li>
-                                <li><i class="fas fa-check"></i> Dane halinde</li>
-                                <li><i class="fas fa-check"></i> Çok yönlü kullanım</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Türlü -->
-                    <div class="product-card-image">
-                        <div class="product-image-wrapper">
-                            <img src="products/türlü 2.jpg" alt="Karışık Turşu" class="product-img">
-                        </div>
-                        <div class="product-info">
-                            <h3>Karışık Turşu</h3>
-                            <p>Geleneksel Türk turşuları. Lahana, biber, havuç ve karma turşu çeşitlerimiz.</p>
-                            <ul class="product-features">
-                                <li><i class="fas fa-check"></i> El yapımı lezzet</li>
-                                <li><i class="fas fa-check"></i> Doğal fermentasyon</li>
-                                <li><i class="fas fa-check"></i> Çeşitli boylar</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Quality Assurance Section -->
-            <div class="quality-section">
-                <h2 class="section-title">Kalite Güvencemiz</h2>
-                <p class="quality-intro">Bankon Gıda olarak, tüm ürünlerimizde en yüksek kalite standartlarını uyguluyoruz.</p>
-                <div class="quality-grid">
-                    <div class="quality-item">
-                        <i class="fas fa-certificate"></i>
-                        <h3>Sertifikalı Üretim</h3>
-                        <p>ISO 9001, HACCP ve TSE belgeli ürünler. Uluslararası kalite standartlarına uygun üretim.</p>
-                    </div>
-                    <div class="quality-item">
-                        <i class="fas fa-snowflake"></i>
-                        <h3>Soğuk Zincir</h3>
-                        <p>Üretimden teslimat anına kadar kesintisiz soğuk zincir garantisi. -18°C saklama koşulları.</p>
-                    </div>
-                    <div class="quality-item">
-                        <i class="fas fa-shield-alt"></i>
-                        <h3>Hijyen Standartları</h3>
-                        <p>En yüksek hijyen standartlarında işleme ve paketleme. Düzenli laboratuvar testleri.</p>
-                    </div>
-                    <div class="quality-item">
-                        <i class="fas fa-truck-fast"></i>
-                        <h3>Hızlı Teslimat</h3>
-                        <p>Türkiye geneline 24 saat içinde teslimat. Soğuk zincir araçlarımızla güvenli nakliye.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Additional Product Categories -->
-            <div class="additional-categories">
-                <h2 class="section-title">Diğer Ürün Kategorilerimiz</h2>
-                <div class="categories-list">
-                    <div class="category-item">
-                        <i class="fas fa-drumstick-bite"></i>
-                        <h3>Köfte Ürünleri</h3>
-                        <p>İnegöl köfte, ızgara köfte, mini köfteler</p>
-                    </div>
-                    <div class="category-item">
-                        <i class="fas fa-hamburger"></i>
-                        <h3>Burger Köfteleri</h3>
-                        <p>Tavuk, dana ve vegan burger çeşitleri</p>
-                    </div>
-                    <div class="category-item">
-                        <i class="fas fa-mortar-pestle"></i>
-                        <h3>Salçalar</h3>
-                        <p>Domates, biber ve karışık salça</p>
-                    </div>
-                    <div class="category-item">
-                        <i class="fas fa-cow"></i>
-                        <h3>Dana Ürünleri</h3>
-                        <p>Kuşbaşı, kıyma, biftek ve rozbif</p>
-                    </div>
-                    <div class="category-item">
-                        <i class="fas fa-cookie-bite"></i>
-                        <h3>Kaplamalı Ürünler</h3>
-                        <p>Crispy chicken, pane tavuk, soslu kanatlar</p>
-                    </div>
-                    <div class="category-item">
-                        <i class="fas fa-concierge-bell"></i>
-                        <h3>Catering Ürünleri</h3>
-                        <p>Toplu paketler ve hazır yemekler</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Call to Action -->
-
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <div class="footer-brand">
-                        <div class="footer-brand-copy">
-                            <h3>Bankon Gıda</h3>
-                            <p>Bankon Gıda Maddeleri San. Tic. Ltd. Şti.</p>
-                            <p>50 yıldır güvenilir hizmet</p>
-                        </div>
-                    </div>
-                    <div class="footer-brand-image">
-                        <img src="bankon.jpeg" alt="Bankon Gıda" />
-                    </div>
+                <div class="footer-brand">
+                    <a href="index.html" aria-label="Bankon Gıda ana sayfa">
+                        <img src="logo3.png" alt="Bankon Gıda" width="949" height="551" loading="lazy">
+                    </a>
+                    <p>Bankon Gıda Maddeleri Sanayi ve Ticaret Limited Şirketi</p>
                 </div>
-                <div class="footer-section">
-                    <h3>Hızlı Linkler</h3>
+                <div>
+                    <h2>Sayfalar</h2>
                     <ul>
-                        <li><a href="index.html">Ana Sayfa</a></li>
                         <li><a href="hakkimizda.html">Hakkımızda</a></li>
                         <li><a href="urunlerimiz.html">Ürünlerimiz</a></li>
                         <li><a href="partnerlerimiz.html">Partnerlerimiz</a></li>
                         <li><a href="iletisim.html">İletişim</a></li>
                     </ul>
                 </div>
-                <div class="footer-section">
-                    <h3>İletişim</h3>
-                    <p><i class="fas fa-phone"></i> 0332 355 82 42</p>
-                    <p><i class="fas fa-envelope"></i> konya@bankon.com.tr</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Karatay / Konya</p>
+                <div>
+                    <h2>İletişim</h2>
+                    <address>
+                        <a href="tel:+903323558242">0332 355 82 42</a>
+                        <a href="mailto:konya@bankon.com.tr">konya@bankon.com.tr</a>
+                        <span>Fetih Mahallesi, Şeyh Ulema Yahşi Caddesi No: 161<br>Karatay / Konya</span>
+                    </address>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Bankon Gıda Maddeleri. Tüm hakları saklıdır.</p>
-            </div>
+            <p class="footer-bottom">&copy; Bankon Gıda Maddeleri. Tüm hakları saklıdır.</p>
         </div>
     </footer>
-
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
